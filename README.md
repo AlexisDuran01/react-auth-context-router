@@ -1,70 +1,72 @@
-# Getting Started with Create React App
+# React Authentication App con Context API y React Router
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Una aplicación React que demuestra autenticación de usuarios usando Context API para manejo de estado global y React Router para navegación SPA.
 
-## Available Scripts
+## 🚀 Tecnologías Utilizadas
 
-In the project directory, you can run:
+### Frontend
+- **React 19** - Framework principal
+- **React Router DOM** - Navegación y routing
+- **React Bootstrap** - Componentes UI
+- **Context API** - Manejo de estado global de autenticación
 
-### `npm start`
+### Backend
+- **ASP.NET Core Minimal API** 
+- **Desplegado en SmarterASP.NET**
+- **Sin base de datos** 
+- **Sin seguridad- fuera del alcance** 
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🔐 Sistema de Autenticación
 
-### `npm test`
+### Context API
+- **`createContext`** - Crea el contexto de autenticación
+- **`useContext`** - Hook para acceder al contexto
+- **`Provider`** - Envuelve la app para compartir estado
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Funcionalidades
+- Login y registro de usuarios
+- Autenticación automática después del registro
+- Logout con limpieza de estado
+- Protección de rutas basada en autenticación
+- Roles de usuario (admin/user)
 
-### `npm run build`
+## 🛣️ Routing (React Router)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Componentes principales
+- **`BrowserRouter`** - Router principal para SPA
+- **`Routes`** - Contenedor de rutas
+- **`Route`** - Definición individual de rutas
+- **`Link`** - Navegación programática
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Rutas configuradas
+- `/` - Home (público con contenido condicional)
+- `/login` - Login
+- `/register` - Registro
+- `/*` - Not Found
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+## 🏗️ Arquitectura
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Estado Global
+El estado de autenticación se maneja centralizadamente en `AuthContext.jsx`:
+- Estado del usuario autenticado
+- Funciones de login/register/logout
+- Loading states
+- Persistencia en localStorage
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🎯 Características Destacadas
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- ✅ Autenticación con Context API
+- ✅ Routing SPA completo
+- ✅ UI responsive con Bootstrap
+- ✅ Manejo de errores y loading states
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📚 Aprendizaje
 
-## Learn More
+Este proyecto demuestra conceptos fundamentales de React:
+- Context API para estado global
+- React Router para navegación
+- Integración con APIs externas
+- Manejo de formularios 
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
